@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	  xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>inchmm</id>
+	<name>Inch and Millimetre</name>
+	<name lang="lt">Coliai ir milimetrai</name>
+	<summary>Convert inch fractions and millimetres, also in the search</summary>
+	<summary lang="lt">Coliai ir milimetrai: skaičiuoklė ir paieška</summary>
+	<description><![CDATA[Convert workshop sizes between inch fractions and millimetres, and see which metric tool is closest to an inch size.
+
+- **Search**: type 3/8 in or 13 mm in the search at the top of any page and see the answer.
+- **Closest size**: the closest whole millimetre or inch fraction, and how far it is from the exact size.
+- **Table**: common inch sizes with the closest metric spanner.
+
+The app stores nothing and sends nothing to other servers.]]></description>
+	<description lang="lt"><![CDATA[Verskite dirbtuvių matmenis tarp colių ir milimetrų ir matykite, kuris metrinis įrankis artimiausias coliniam dydžiui.
+
+- **Paieška**: puslapio viršuje įrašykite 3/8 in arba 13 mm ir matysite atsakymą.
+- **Artimiausias dydis**: artimiausias sveikas milimetras arba colio dalis ir skirtumas nuo tikslaus dydžio.
+- **Lentelė**: dažniausi coliniai dydžiai ir artimiausias metrinis raktas.
+
+Programėlė nieko nesaugo ir į kitus serverius nieko nesiunčia.]]></description>
+	<version>1.0.0</version>
+	<licence>agpl</licence>
+	<author mail="info@dirbtuvems.lt" homepage="https://dirbtuvems.lt/">Justas Arbatauskis</author>
+	<namespace>InchMm</namespace>
+	<category>tools</category>
+	<category>search</category>
+	<website>https://dirbtuvems.lt/coliniu-ir-metriniu-raktu-atitikmenys/</website>
+	<bugs>https://github.com/ello-lithuania/nextcloud-inchmm/issues</bugs>
+	<repository type="git">https://github.com/ello-lithuania/nextcloud-inchmm.git</repository>
+	<screenshot>https://raw.githubusercontent.com/ello-lithuania/nextcloud-inchmm/main/screenshots/app.png</screenshot>
+	<screenshot>https://raw.githubusercontent.com/ello-lithuania/nextcloud-inchmm/main/screenshots/search.png</screenshot>
+	<dependencies>
+		<nextcloud min-version="33" max-version="35"/>
+	</dependencies>
+	<navigations>
+		<navigation>
+			<name>Inch and Millimetre</name>
+			<route>inchmm.page.index</route>
+		</navigation>
+	</navigations>
+</info>
